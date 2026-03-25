@@ -1,4 +1,4 @@
-﻿# Wedding Photographer Portfolio Template
+# Wedding Photographer Portfolio Template
 
 This template includes:
 - Home-1 and Home-2 landing pages
