@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login and Signup Dashboard Access</title>
+    <meta name="description" content="Login or sign up to access wedding album links, invoices, deliverables, and secure gallery downloads.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poly:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/dark-mode.css">
+    <link rel="stylesheet" href="../assets/css/rtl.css">
+    <style>
+      body[data-page="login"] .menu-toggle {
+        display: none !important;
+      }
+
+      body[data-page="login"] .header-actions .btn {
+        width: 44px;
+        min-width: 44px;
+        min-height: 44px;
+        padding: 0;
+      }
+
+      @media (min-width: 1024px) {
+        body[data-page="login"] .header-shell {
+          grid-template-columns: auto 1fr auto;
+        }
+
+        body[data-page="login"] .header-actions {
+          justify-self: end;
+        }
+      }
+
+      @media (max-width: 1023.98px) {
+        body[data-page="login"] .header-shell {
+          grid-template-columns: minmax(0, 1fr) auto;
+          grid-template-rows: auto;
+          align-items: center;
+        }
+
+        body[data-page="login"] .header-actions {
+          grid-column: auto;
+          justify-self: end;
+          justify-content: flex-end;
+          flex-wrap: nowrap;
+          margin-top: 0;
+        }
+
+        body[data-page="login"] .page-hero h1 {
+          white-space: normal;
+        }
+      }
+
+      @media (max-width: 389.98px) {
+        body[data-page="login"] .header-shell {
+          grid-template-columns: auto 1fr;
+          grid-template-rows: auto auto;
+        }
+
+        body[data-page="login"] .header-actions {
+          grid-column: 1 / -1;
+          justify-content: flex-start;
+          flex-wrap: wrap;
+          margin-top: 8px;
+        }
+
+        body[data-page="login"] .header-actions .btn {
+          width: 40px;
+          min-width: 40px;
+          min-height: 40px;
+        }
+      }
+
+      body[data-page="login"] .page-hero h1 {
+        font-size: clamp(1.85rem, 5vw, 2.8rem);
+        white-space: normal;
+      }
+
+      body[data-page="login"] .page-hero {
+        padding-top: 24px;
+      }
+
+    </style>
+  </head>
+  <body data-page="login">
+    <header class="site-header">
+      <div class="container header-shell">
+        <a class="brand" href="./index.html">
+          <span class="brand-mark" aria-hidden="true"><i class="fa-solid fa-camera-retro"></i></span>
+          <span class="brand-copy">
+            <strong>Eternal Wedding Stories</strong>
+            <small>Luxury wedding photography</small>
+          </span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span>
+          </span>
+          <span>
+          </span>
+          <span>
+          </span>
+        </button>
+        <div class="header-actions">
+          <button class="icon-btn theme-toggle" type="button" aria-label="Toggle dark mode">
+            <span class="material-symbols-outlined" aria-hidden="true">dark_mode</span>
+          </button>
+          <button class="icon-btn dir-toggle" type="button" aria-label="Toggle RTL">
+            <span class="material-symbols-outlined" aria-hidden="true">swap_horiz</span>
+          </button>
+          <a class="btn btn-primary" href="./index.html" aria-label="Home">
+            <i class="fa-solid fa-house" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="page-hero reveal">
+        <div class="container">
+          <p class="eyebrow">Client Access</p>
+          <h1>Secure access to albums, invoices, and deliverables</h1>
+          <p>Manage your gallery, approvals, and downloads in one private dashboard.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container auth-layout">
+          <div class="auth-toggle auth-toggle-bg" data-auth-toggle data-auth-default="login" style="background-image: url('../assets/images/login-toggle-3584930.jpg');">
+            <button class="btn btn-secondary active" type="button" data-auth-tab="login" aria-controls="auth-login" aria-selected="true">Login</button>
+            <button class="btn btn-secondary" type="button" data-auth-tab="signup" aria-controls="auth-signup" aria-selected="false">Signup</button>
+          </div>
+          <form id="auth-login" class="auth-card reveal auth-panel active" novalidate data-validate data-auth-panel="login">
+            <h2>Login</h2>
+            <p>Access your gallery links, approvals, and download permissions.</p>
+            <label>Email<input type="email" name="login-email" required placeholder="you@example.com">
+              <span class="error-text">
+              </span>
+            </label>
+            <label>Password<input type="password" name="login-password" required minlength="6" placeholder="Password">
+              <span class="error-text">
+              </span>
+            </label>
+            <a href="#" class="text-link">Forgot password?</a>
+            <button class="btn btn-primary" type="submit">Login</button>
+          </form>
+          <form id="auth-signup" class="auth-card reveal auth-panel" novalidate data-validate data-auth-panel="signup">
+            <h2>Signup</h2>
+            <p>Create a secure account to receive deliverables and payment updates.</p>
+            <label>Name<input type="text" name="signup-name" required minlength="2" placeholder="Your full name">
+              <span class="error-text">
+              </span>
+            </label>
+            <label>Email<input type="email" name="signup-email" required placeholder="you@example.com">
+              <span class="error-text">
+              </span>
+            </label>
+            <label>Password<input type="password" name="signup-password" required minlength="6" placeholder="Create a password">
+              <span class="error-text">
+              </span>
+            </label>
+            <label>Phone<input type="tel" name="signup-phone" required pattern="[0-9]{10}" placeholder="10 digit number">
+              <span class="error-text">
+              </span>
+            </label>
+            <button class="btn btn-primary" type="submit">Create Account</button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <script src="https://kit.fontawesome.com/7d6c7f9c63.js" crossorigin="anonymous">
+    </script>
+    <script src="../assets/js/main.js">
+    </script>
+  </body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

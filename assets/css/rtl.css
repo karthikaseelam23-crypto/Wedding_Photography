@@ -1,0 +1,67 @@
+﻿html[dir="rtl"] body,
+body.rtl-enabled {
+  direction: rtl;
+  text-align: right;
+}
+
+html[dir="rtl"] .button-row,
+body.rtl-enabled .button-row,
+html[dir="rtl"] .tag-row,
+body.rtl-enabled .tag-row,
+html[dir="rtl"] .social-row,
+body.rtl-enabled .social-row,
+html[dir="rtl"] .filter-row,
+body.rtl-enabled .filter-row {
+  flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .check-list li,
+body.rtl-enabled .check-list li {
+  padding-left: 0;
+  padding-right: 28px;
+}
+
+html[dir="rtl"] .check-list li::before,
+body.rtl-enabled .check-list li::before {
+  left: auto;
+  right: 0;
+}
+
+html[dir="rtl"] .vision-row,
+body.rtl-enabled .vision-row {
+  flex-direction: row-reverse;
+  margin-right: 0;
+  margin-left: auto;
+}
+
+html[dir="rtl"] .vision-row.offset,
+body.rtl-enabled .vision-row.offset {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+html[dir="rtl"] .overlay-caption,
+body.rtl-enabled .overlay-caption,
+html[dir="rtl"] .post-nav,
+body.rtl-enabled .post-nav {
+  flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .nav-submenu,
+body.rtl-enabled .nav-submenu {
+  left: auto;
+  right: 0;
+}
+html[dir="rtl"] .nav-submenu::before,
+body.rtl-enabled .nav-submenu::before {
+  left: auto;
+  right: 18px;
+  border-left: 0;
+  border-right: 1px solid var(--border);
+}
+
+html[dir="rtl"] .nav-submenu a,
+body.rtl-enabled .nav-submenu a {
+  padding-left: 0;
+  padding-right: 12px;
+}

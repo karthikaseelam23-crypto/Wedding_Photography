@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Wedding Photographer</title>
+    <meta name="description" content="Contact Eterna Wedding Stories to check availability, share your wedding date, and send a booking inquiry with simple validation.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poly:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/dark-mode.css">
+    <link rel="stylesheet" href="../assets/css/rtl.css">
+  </head>
+  <body data-page="contact">
+    <header class="site-header">
+      <div class="container header-shell">
+        <a class="brand" href="./index.html">
+          <span class="brand-mark" aria-hidden="true"><i class="fa-solid fa-camera-retro"></i></span>
+          <span class="brand-copy">
+            <strong>Eternal Wedding Stories</strong>
+            <small>Luxury wedding photography</small>
+          </span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span>
+          </span>
+          <span>
+          </span>
+          <span>
+          </span>
+        </button>
+                <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+          <div class="nav-item has-submenu">
+            <a class="nav-trigger" href="./index.html">Home</a>
+            <div class="nav-submenu home-submenu">
+              <a href="./index.html">Home-1</a>
+              <a href="./home-2.html">Home-2</a>
+            </div>
+          </div>
+          <a href="./about.html">About</a>
+          <div class="nav-item has-submenu">
+            <a class="nav-trigger" href="./gallery.html">Pages</a>
+            <div class="nav-submenu">
+              <a href="./gallery.html">Gallery</a>
+              <a href="./services.html">Services</a>
+              <a href="./pricing.html">Pricing</a>
+              <a href="./reviews.html">Reviews</a>
+              <a href="./faq.html">FAQ</a>
+              <a href="./login.html">Login </a>
+              <a href="./blog-details.html">Blog Details</a>
+              <a href="./404.html">404 Page</a>
+            </div>
+          </div>
+          <a href="./blog.html">Blog</a>
+          <a href="./contact.html" class="active">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <button class="icon-btn theme-toggle" type="button" aria-label="Toggle dark mode">
+            <span class="material-symbols-outlined" aria-hidden="true">dark_mode</span>
+          </button>
+          <button class="icon-btn dir-toggle" type="button" aria-label="Toggle RTL">
+            <span class="material-symbols-outlined" aria-hidden="true">swap_horiz</span>
+          </button>
+          <a class="btn btn-primary" href="./login.html">Login</a>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="page-hero has-bg contact-hero reveal">
+        <div class="container">
+          <p class="eyebrow">Contact</p>
+          <h1>Check availability for your dates</h1>
+          <p>Share your city, timeline, and celebration style to receive a tailored response.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container contact-intro">
+          <div class="contact-intro__media reveal">
+            <img src="https://images.pexels.com/photos/265854/pexels-photo-265854.jpeg" alt="Bride walking along the shoreline" loading="lazy">
+          </div>
+          <div class="contact-intro__panel reveal">
+            <p class="eyebrow contact-intro__eyebrow"><span>Let's Talk</span></p>
+            <h2>Get In Touch With Us</h2>
+            <p class="contact-intro__lead">Our doors are never closed. Let's start a dialogue and go on an adventure together.</p>
+            <ul class="contact-intro__list">
+              <li>
+                <span class="contact-intro__icon" aria-hidden="true">
+                  <span class="material-symbols-outlined">call</span>
+                </span>
+                <div class="contact-intro__details">
+                  <span class="contact-intro__label">Phone</span>
+                  <a href="tel:+123456789012">+123 (456) 789012</a>
+                </div>
+              </li>
+              <li>
+                <span class="contact-intro__icon" aria-hidden="true">
+                  <span class="material-symbols-outlined">mail</span>
+                </span>
+                <div class="contact-intro__details">
+                  <span class="contact-intro__label">Email</span>
+                  <a href="mailto:info@dreamweds.com">info@dreamweds.com</a>
+                </div>
+              </li>
+              <li>
+                <span class="contact-intro__icon" aria-hidden="true">
+                  <span class="material-symbols-outlined">location_on</span>
+                </span>
+                <div class="contact-intro__details">
+                  <span class="contact-intro__label">Visit</span>
+                  <span>123 Main Street, NY, USA</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container contact-layout">
+          <form class="contact-form reveal" novalidate data-validate>
+            <div class="form-grid">
+              <label>Name<input type="text" name="name" required minlength="2" placeholder="Your full name">
+                <span class="error-text">
+                </span>
+              </label>
+              <label>Phone<input type="tel" name="phone" required pattern="[0-9]{10}" placeholder="10 digit number">
+                <span class="error-text">
+                </span>
+              </label>
+              <label>Email<input type="email" name="email" required placeholder="you@example.com">
+                <span class="error-text">
+                </span>
+              </label>
+              <label>Wedding date<input type="date" name="wedding-date" required>
+                <span class="error-text">
+                </span>
+              </label>
+              <label>Location<input type="text" name="location" required placeholder="City / Venue">
+                <span class="error-text">
+                </span>
+              </label>
+              <label class="full-width">Message<textarea name="message" required minlength="20" placeholder="Tell us about your celebration, guest count, and style">
+              </textarea>
+              <span class="error-text">
+              </span>
+            </label>
+          </div>
+          <button class="btn btn-primary" type="submit">Send Inquiry</button>
+          <p>We typically respond within 48 hours with availability and next steps.</p>
+          <p class="form-success" role="status" aria-live="polite">
+          </p>
+        </form>
+        <div class="contact-card reveal">
+          <h2>Studio Details</h2>
+          <p>12 Rose Avenue, Hyderabad, Telangana 500081</p>
+          <p>
+            <a href="tel:+919876543210">Call: +91 98765 43210</a>
+          </p>
+          <p>
+            <a href="https://wa.me/919876543210">WhatsApp Us</a>
+          </p>
+          <p>Studio hours: Mon-Sat, 10:00 AM - 7:00 PM</p>
+          <div class="map-placeholder">
+            <img src="../assets/images/contact-studio-pexels-35441121.jpg" alt="Studio interior detail">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+      <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="footer-icon" aria-hidden="true"><i class="fa-solid fa-camera-retro"></i></span>
+          <div>
+            <strong>Eternal Wedding Stories</strong>
+            <small>Luxury wedding photography</small>
+          </div>
+        </div>
+        <p>Transform your wedding moments into timeless memories with calm, cinematic storytelling and heartfelt direction.</p>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-phone"></i><a href="tel:+919876543210">+91 98765 43210</a></li>
+          <li><i class="fa-solid fa-envelope"></i><a href="mailto:hello@eternaweddings.com">hello@eternaweddings.com</a></li>
+          <li><i class="fa-solid fa-location-dot"></i><span>Hyderabad, India</span></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="./index.html">Home 1</a></li>
+          <li><a href="./home-2.html">Home 2</a></li>
+          <li><a href="./about.html">About</a></li>
+          <li><a href="./services.html">Services</a></li>
+          <li><a href="./pricing.html">Pricing</a></li>
+          <li><a href="./blog.html">Blog</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul class="footer-links">
+          <li><a href="./gallery.html">Gallery</a></li>
+          <li><a href="./reviews.html">Reviews</a>
+              <a href="./faq.html">FAQ</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+          <li><a href="./login.html">Login</a></li>
+          <li><a href="./blog-details.html">Blog Details</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Studio Notes</h4>
+        <p class="footer-note">2026 bookings are open. We accept a limited number of weddings per month for a focused, boutique experience.</p>
+        <ul class="footer-meta">
+          <li><strong>Gallery:</strong> 4-8 weeks delivery</li>
+          <li><strong>Films:</strong> 6-10 weeks delivery</li>
+          <li><strong>Travel:</strong> India wide celebrations</li>
+        </ul>
+        <div class="footer-follow">
+          <h4>Follow Us</h4>
+          <div class="footer-social">
+            <a href="#" aria-label="Follow on Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Follow on Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Follow on Twitter"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" aria-label="Watch on YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Eternal Wedding Stories. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms &amp; Conditions</a>
+        <a href="../sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="https://kit.fontawesome.com/7d6c7f9c63.js" crossorigin="anonymous">
+  </script>
+  <script src="../assets/js/main.js">
+  </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
