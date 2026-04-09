@@ -72,7 +72,7 @@ document.querySelectorAll('.dir-toggle').forEach((button) => {
 });
 
 const menuToggles = Array.from(document.querySelectorAll('.menu-toggle'));
-const mobileMenuQuery = window.matchMedia('(max-width: 1023.98px)');
+const mobileMenuQuery = window.matchMedia('(max-width: 1100px)');
 const navItemsWithSubmenu = siteNav
   ? Array.from(siteNav.querySelectorAll('.nav-item.has-submenu'))
   : [];
@@ -499,6 +499,27 @@ document.querySelectorAll('[data-show-more]').forEach((section) => {
   applyVisibility(false);
 });
 
+document.querySelectorAll('[data-password-toggle]').forEach((button) => {
+  const field = button.closest('.password-field');
+  const input = field?.querySelector('input');
+  const icon = button.querySelector('i');
+  if (!input || !icon) return;
+
+  const syncPasswordField = (revealed) => {
+    input.type = revealed ? 'text' : 'password';
+    button.setAttribute('aria-pressed', String(revealed));
+    button.setAttribute('aria-label', revealed ? 'Hide password' : 'Show password');
+    icon.classList.toggle('fa-eye', !revealed);
+    icon.classList.toggle('fa-eye-slash', revealed);
+  };
+
+  button.addEventListener('click', () => {
+    syncPasswordField(input.type === 'password');
+  });
+
+  syncPasswordField(false);
+});
+
 document.querySelectorAll('[data-auth-toggle]').forEach((toggle) => {
   const section = toggle.closest('.section');
   const buttons = Array.from(toggle.querySelectorAll('[data-auth-tab]'));
@@ -515,6 +536,10 @@ document.querySelectorAll('[data-auth-toggle]').forEach((toggle) => {
       const isActive = panel.dataset.authPanel === tab;
       panel.classList.toggle('active', isActive);
       panel.setAttribute('aria-hidden', String(!isActive));
+      if (!isActive) {
+        const success = panel.querySelector('.form-success');
+        if (success) success.textContent = '';
+      }
     });
   };
 
@@ -550,21 +575,52 @@ const validationMessages = {
   valueMissing: 'This field is required.',
   typeMismatch: 'Please enter a valid value.',
   tooShort: 'Please enter a little more detail.',
-  patternMismatch: 'Please match the requested format.'
+  patternMismatch: 'Please match the requested format.',
+  customError: 'Please check this field.'
 };
 
 document.querySelectorAll('form[data-validate]').forEach((form) => {
   const inputs = form.querySelectorAll('input, textarea');
-  const showError = (input) => {
-    const error = input.parentElement.querySelector('.error-text');
-    if (!error) return;
+  const getErrorElement = (input) =>
+    input.closest('label')?.querySelector('.error-text') ||
+    input.closest('.auth-consent')?.querySelector('.error-text') ||
+    input.parentElement.querySelector('.error-text');
+
+  const getValidationMessage = (input) => {
+    input.setCustomValidity('');
+    const matchSelector = input.dataset.match;
+    if (matchSelector) {
+      const source = form.querySelector(matchSelector);
+      if (input.value && source && input.value !== source.value) {
+        input.setCustomValidity(input.dataset.matchMessage || 'Please match the requested format.');
+      }
+    }
+
     const validity = input.validity;
-    const message = Object.keys(validationMessages).find((key) => validity[key]);
-    error.textContent = message ? validationMessages[message] : '';
+    if (validity.customError) {
+      return input.validationMessage;
+    }
+    const messageKey = Object.keys(validationMessages).find((key) => validity[key]);
+    return messageKey ? validationMessages[messageKey] : '';
+  };
+
+  const showError = (input) => {
+    const error = getErrorElement(input);
+    if (!error) return;
+    error.textContent = getValidationMessage(input);
   };
 
   inputs.forEach((input) => {
-    input.addEventListener('input', () => showError(input));
+    input.addEventListener('input', () => {
+      showError(input);
+      if (input.id) {
+        form.querySelectorAll(`[data-match="#${input.id}"]`).forEach((matchInput) => {
+          showError(matchInput);
+        });
+      }
+      const success = form.querySelector('.form-success');
+      if (success) success.textContent = '';
+    });
     input.addEventListener('blur', () => showError(input));
   });
 
@@ -577,8 +633,27 @@ document.querySelectorAll('form[data-validate]').forEach((form) => {
     });
     const success = form.querySelector('.form-success');
     if (valid && success) {
-      success.textContent = 'Your message has been captured. We will reply within 24 hours.';
+      success.textContent = form.dataset.successMessage || 'Your message has been captured. We will reply within 24 hours.';
       form.reset();
+      form.querySelectorAll('.password-field input').forEach((passwordInput) => {
+        passwordInput.type = 'password';
+      });
+      form.querySelectorAll('[data-password-toggle]').forEach((button) => {
+        button.setAttribute('aria-pressed', 'false');
+        button.setAttribute('aria-label', 'Show password');
+        const icon = button.querySelector('i');
+        if (icon) {
+          icon.classList.add('fa-eye');
+          icon.classList.remove('fa-eye-slash');
+        }
+      });
+      inputs.forEach((input) => {
+        input.setCustomValidity('');
+        const error = getErrorElement(input);
+        if (error) error.textContent = '';
+      });
+    } else if (success) {
+      success.textContent = '';
     }
   });
 });

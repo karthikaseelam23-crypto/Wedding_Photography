@@ -1,27 +1,30 @@
 body.theme-dark {
-  --bg: #0a121a;
-  --surface: #121c28;
-  --surface-strong: #1a2735;
-  --text: #edf2f7;
-  --muted: #9aa9b8;
-  --primary: #9bb2c8;
-  --secondary: #2a4660;
-  --accent: #5f9fb8;
+  --bg: #120d11;
+  --surface: #1b1418;
+  --surface-strong: #251c22;
+  --text: #f8eff2;
+  --muted: #d1b6bf;
+  --primary: #d7aab6;
+  --secondary: #4f313b;
+  --accent: #c68a9a;
+  --primary-rgb: 215, 170, 182;
+  --secondary-rgb: 79, 49, 59;
+  --accent-rgb: 198, 138, 154;
   --footer-accent: var(--primary);
   --border: rgba(255, 255, 255, 0.09);
   --shadow: 0 22px 46px rgba(2, 8, 18, 0.45);
 }
 
-body.theme-dark .site-header { background: rgba(10, 18, 26, 0.88); }
-body.theme-dark .btn-primary { color: #091018; background: var(--primary); }
+body.theme-dark .site-header { background: rgba(18, 13, 17, 0.88); }
+body.theme-dark .btn-primary { color: #160d10; background: var(--primary); }
 body.theme-dark .site-footer {
-  background: radial-gradient(circle at top left, rgba(18, 22, 34, 0.98), #05070b 60%);
+  background: radial-gradient(circle at top left, rgba(48, 28, 36, 0.98), #070507 60%);
 }
 body.theme-dark .search-form input,
 body.theme-dark .contact-form input,
 body.theme-dark .contact-form textarea,
 body.theme-dark .auth-card input,
-body.theme-dark .icon-btn { background: #1a2735; color: var(--text); }
+body.theme-dark .icon-btn { background: #261c22; color: var(--text); }
 
 body.theme-dark .why-choose {
   backdrop-filter: blur(18px);
@@ -40,13 +43,7 @@ body.theme-dark[data-page="about"] .stats-band {
 body.theme-dark[data-page="home-2"] .why-choose {
   border-bottom: 0;
 }
-body.theme-dark[data-page="gallery"] .page-hero.gallery-hero-video {
-  background-position: center top;
-}
 body.theme-dark[data-page="gallery"] .page-hero.gallery-hero-video .container {
   padding-top: 24px;
 }
-body.theme-dark[data-page="services"] .page-hero.services-hero {
-  background-position: center 22%;
-  padding-top: 164px;
-}
+body.theme-dark[data-page="services"] .page-hero.services-hero { padding-top: 164px; }

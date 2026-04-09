@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Wedding Photography Reviews</title>
     <meta name="description" content="Read couple reviews, star ratings, and video testimonial highlights from weddings photographed by Eterna Wedding Stories.">
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poly:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
@@ -48,13 +49,12 @@
               <a href="./services.html">Services</a>
               <a href="./pricing.html">Pricing</a>
               <a href="./reviews.html" class="active">Reviews</a>
-              <a href="./login.html">Login </a>
-              <a href="./blog-details.html">Blog Details</a>
               <a href="./404.html">404 Page</a>
             </div>
           </div>
           <a href="./blog.html">Blog</a>
           <a href="./contact.html">Contact</a>
+          <a class="nav-mobile-only" href="./login.html">Login</a>
         </nav>
         <div class="header-actions">
           <button class="icon-btn theme-toggle" type="button" aria-label="Toggle dark mode">
@@ -77,28 +77,31 @@
           <p>Honest reflections from couples who wanted calm direction and timeless images.</p>
         </div>
       </section>
-      <section class="section">
+      <section class="section" data-show-more data-show-more-limit="3">
         <div class="container card-grid">
-          <article class="review-card reveal">
+          <article class="review-card reveal" data-show-more-item style="--review-bg: url('../assets/images/review-pexels-33557587.jpg');">
             <img src="../assets/images/review-pexels-33557587.jpg" alt="Romantic couple in elegant attire outdoors">
             <p>Every image felt emotional and polished. We loved how comfortable they made us feel.</p>
             <strong>Rhea &amp; Sam</strong>
           </article>
-          <article class="review-card reveal">
+          <article class="review-card reveal" data-show-more-item style="--review-bg: url('../assets/images/review-pexels-14652046.jpg');">
             <img src="../assets/images/review-pexels-14652046.jpg" alt="Couple looking at each other">
             <p>Our gallery told the whole story, including small family moments we missed on the day.</p>
             <strong>Diya &amp; Arjun</strong>
           </article>
-          <article class="review-card reveal">
+          <article class="review-card reveal" data-show-more-item style="--review-bg: url('../assets/images/review-pexels-16840955.jpg');">
             <img src="../assets/images/review-pexels-16840955.jpg" alt="Cheerful couple sitting on the ground">
             <p>The film pacing, music, and editing quality were simply beautiful.</p>
             <strong>Anaya &amp; Keshav</strong>
           </article>
-          <article class="review-card reveal">
+          <article class="review-card reveal" data-show-more-item style="--review-bg: url('../assets/images/gallery-2.jpg');">
             <img src="../assets/images/gallery-2.jpg" alt="Couple review photo">
             <p>The team anticipated everything and kept the day smooth, joyful, and relaxed.</p>
             <strong>Meera &amp; Rohan</strong>
           </article>
+        </div>
+        <div class="container section-more" data-show-more-wrapper>
+          <button class="text-link reviews-see-more" type="button" data-show-more-btn>See More</button>
         </div>
       </section>
       <section class="section muted-section">
@@ -129,7 +132,7 @@
           </article>
         </div>
       </section>
-      <section class="section reviews-testimonials">
+      <section class="section reviews-testimonials" data-show-more data-show-more-limit="3">
         <div class="container reviews-testimonials__container">
           <div class="reviews-testimonials__header reveal">
             <img src="https://cdn.prod.website-files.com/651db1b67b9f327eda6b77ed/651db3846b42b70bee9a1bec_leaf.png" loading="lazy" width="69" alt="" class="reviews-testimonials__icon">
@@ -138,21 +141,21 @@
           </div>
           <div class="reviews-testimonials__grid">
             <div class="reviews-testimonials__column">
-              <article class="reviews-testimonials__card reveal">
+              <article class="reviews-testimonials__card reveal" data-show-more-item>
                 <p class="reviews-testimonials__text">“We were looking for photographs that felt natural, elegant, and full of emotion, and the team delivered exactly that. Every image beautifully captured the joy,
                    love, and little details of our day in a way we will treasure forever.”</p>
                 <div class="reviews-testimonials__meta">
                   <p class="reviews-testimonials__name">Aanya &amp; Rohan</p>
                 </div>
               </article>
-              <article class="reviews-testimonials__card reveal">
+              <article class="reviews-testimonials__card reveal" data-show-more-item>
                 <p class="reviews-testimonials__text">“From our first conversation to the final gallery, the entire experience felt smooth, warm, and professional. They made us feel completely comfortable in front of the camera,
                    and the photographs tell our story so beautifully.”"</p>
                 <div class="reviews-testimonials__meta">
                   <p class="reviews-testimonials__name">Sneha &amp; Arjun</p>
                 </div>
               </article>
-              <article class="reviews-testimonials__card reveal">
+              <article class="reviews-testimonials__card reveal" data-show-more-item>
                 <p class="reviews-testimonials__text">"“Our wedding film and photographs exceeded every expectation. The team captured not just the big moments, but also the
                    quiet emotions and candid memories that made the day feel truly ours.”</p>
                 <div class="reviews-testimonials__meta">
@@ -161,21 +164,21 @@
               </article>
             </div>
             <div class="reviews-testimonials__column">
-              <article class="reviews-testimonials__card reveal">
+              <article class="reviews-testimonials__card reveal" data-show-more-item>
                 <p class="reviews-testimonials__text">"“The attention to detail, creativity, and storytelling were incredible. Every picture feels timeless and full of life, and
                    we are so grateful to have these memories preserved so beautifully.”</p>
                 <div class="reviews-testimonials__meta">
                   <p class="reviews-testimonials__name">Nisha &amp; Vivek</p>
                 </div>
               </article>
-              <article class="reviews-testimonials__card reveal">
+              <article class="reviews-testimonials__card reveal" data-show-more-item>
                 <p class="reviews-testimonials__text">“We wanted a blend of candid moments and elegant portraits, and the results were beyond perfect.
                   The images feel artistic, emotional, and deeply personal to our journey.”</p>
                 <div class="reviews-testimonials__meta">
                   <p class="reviews-testimonials__name">Kavya &amp; Raviendra</p>
                 </div>
               </article>
-              <article class="reviews-testimonials__card reveal">
+              <article class="reviews-testimonials__card reveal" data-show-more-item>
                 <p class="reviews-testimonials__text">“They captured our celebration with so much heart and authenticity. Looking through our gallery brings back every smile, every tear,
                    and every beautiful moment exactly as we remember it.”</p>
                 <div class="reviews-testimonials__meta">
@@ -184,21 +187,21 @@
               </article>
             </div>
             <div class="reviews-testimonials__column">
-              <article class="reviews-testimonials__card reveal">
+              <article class="reviews-testimonials__card reveal" data-show-more-item>
                 <p class="reviews-testimonials__text">“Our wedding photos feel like a beautiful storybook of our day. Every moment, from the emotional
                    ceremony to the joyful celebrations, was captured so naturally and elegantly.”</p>
                 <div class="reviews-testimonials__meta">
                   <p class="reviews-testimonials__name">Priya &amp; Aditya</p>
                 </div>
               </article>
-              <article class="reviews-testimonials__card reveal">
+              <article class="reviews-testimonials__card reveal" data-show-more-item>
                 <p class="reviews-testimonials__text">“The team was incredibly professional and made the entire experience comfortable and enjoyable. The photographs perfectly 
                   captured our personalities and the happiness of our wedding day.”</p>
                 <div class="reviews-testimonials__meta">
                   <p class="reviews-testimonials__name">Anjali &amp; Vikram</p>
                 </div>
               </article>
-              <article class="reviews-testimonials__card reveal">
+              <article class="reviews-testimonials__card reveal" data-show-more-item>
                 <p class="reviews-testimonials__text">“We were amazed by how beautifully every detail and emotion was documented. Looking through
                    our photos brings back all the memories and feelings from our special day.”</p>
                 <div class="reviews-testimonials__meta">
@@ -206,6 +209,9 @@
                 </div>
               </article>
             </div>
+          </div>
+          <div class="section-more" data-show-more-wrapper>
+            <button class="text-link reviews-see-more" type="button" data-show-more-btn>See More</button>
           </div>
         </div>
       </section>
