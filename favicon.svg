@@ -1,14 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Wedding photography favicon">
   <defs>
-    <linearGradient id="bg" x1="12" y1="8" x2="52" y2="56" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#f6d5a1" />
-      <stop offset="1" stop-color="#b26a4b" />
+    <linearGradient id="bg" x1="10" y1="8" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2a171b" />
+      <stop offset="0.58" stop-color="#6f4250" />
+      <stop offset="1" stop-color="#a06f7d" />
     </linearGradient>
+    <linearGradient id="gold" x1="16" y1="10" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff1c7" />
+      <stop offset="0.45" stop-color="#d9a95f" />
+      <stop offset="1" stop-color="#8c5a25" />
+    </linearGradient>
+    <radialGradient id="lensGlow" cx="32" cy="38" r="15" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff7ee" />
+      <stop offset="0.48" stop-color="#d8b179" />
+      <stop offset="1" stop-color="#3a2027" />
+    </radialGradient>
   </defs>
-  <rect width="64" height="64" rx="16" fill="url(#bg)" />
-  <path d="M20 23h7l3-4h8l3 4h3c3.866 0 7 3.134 7 7v15c0 3.866-3.134 7-7 7H20c-3.866 0-7-3.134-7-7V30c0-3.866 3.134-7 7-7Z" fill="#fff4eb" />
-  <circle cx="32" cy="37" r="10" fill="#b26a4b" />
-  <circle cx="32" cy="37" r="5" fill="#fff4eb" />
-  <circle cx="45" cy="29" r="2.5" fill="#b26a4b" />
-  <path d="M32 14c2.8-3.2 8-3.6 10.8-.6 2.5 2.7 2.3 7-.4 9.5L32 32.6l-10.4-9.7c-2.7-2.5-2.9-6.8-.4-9.5 2.8-3 8-2.6 10.8.6Z" fill="#8d3c45" />
+  <rect width="64" height="64" rx="18" fill="url(#bg)" />
+  <path d="M17 28h8.5l3.3-4.8h8.4l3.3 4.8H47c3.3 0 6 2.7 6 6v14c0 3.3-2.7 6-6 6H17c-3.3 0-6-2.7-6-6V34c0-3.3 2.7-6 6-6Z" fill="#fff8f1" />
+  <path d="M17 28h8.5l3.3-4.8h8.4l3.3 4.8H47c3.3 0 6 2.7 6 6v14c0 3.3-2.7 6-6 6H17c-3.3 0-6-2.7-6-6V34c0-3.3 2.7-6 6-6Z" fill="none" stroke="url(#gold)" stroke-width="2" />
+  <circle cx="28" cy="17" r="6.6" fill="none" stroke="url(#gold)" stroke-width="3.2" />
+  <circle cx="37" cy="17" r="6.6" fill="none" stroke="url(#gold)" stroke-width="3.2" />
+  <path d="M32.5 8.8 35 13h-5l2.5-4.2Z" fill="#fff1c7" />
+  <circle cx="32" cy="40" r="11" fill="#2a171b" />
+  <circle cx="32" cy="40" r="8" fill="url(#lensGlow)" />
+  <circle cx="32" cy="40" r="3.3" fill="#2a171b" />
+  <circle cx="46" cy="34" r="2.4" fill="#8b5d6a" />
+  <path d="M25.5 39.8c1.5-4 4.1-6 7.2-5.8 2.9.2 5.2 2.4 6.1 5.9-1.7-2.2-4-3.4-6.8-3.4-2.6 0-4.8 1.1-6.5 3.3Z" fill="#fff8f1" opacity="0.74" />
 </svg>
